@@ -1,80 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera pagina</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Empresa</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
 </head>
-<body>
-    
 
-    <!--
-    EJERCICIO PARA ALUMNOS ( 15 min)
-    Crea esta estructura en tu editor y abrela en el navegador.
-    observa  como se ve SIN ningun estilo
-    -->
+<body class="font-sans">
 
-    <header>
-        <div>
-            <h1>Mi empresa</h1>
-            <nav>
-                <a href="#inicio">Inicio</a>
-                <a href="#servicios">Servicios</a>
-                <a href="#contacto">Contacto</a>
-            </nav>
-        </div>
-    </header>
+<!-- HEADER -->
+<header class="bg-green-500 text-white p-4">
+<div class="flex justify-between items-center max-w-6xl mx-auto">
 
-    <main>
+<h1 class="text-xl font-bold">Mi Empresa</h1>
 
-        <section id="inicio">
-            <h2>Bienvenidos</h2>
-            <p>Somos una empresa dedicada a crear soluciones digitales</p>
-            <button>Ver mas</button>
-            <button>Contactar</button>
-        </section>
-    <section id="servicios">
-        <h2>Nuestros Servicios</h2>
+<nav class="flex gap-6">
+<a href="#inicio" class="hover:underline">Inicio</a>
+<a href="#servicios" class="hover:underline">Servicios</a>
+<a href="#contacto" class="hover:underline">Contacto</a>
+</nav>
 
-        <article>
-            <h3>Diseño Web</h3>
-            <p>Creamos sitios web modernos y funcionales.</p>
-        </article>
+</div>
+</header>
 
-        <article>
-            <h3>Desarrollo</h3>
-            <p>Programamos aplicaciones a medida.</p>
-        </article>
+<!-- SECCIÓN INICIO -->
+<section id="inicio" class="bg-gray-100 text-center py-16 px-6">
 
-        <article>
-            <h3>Marketing</h3>
-            <p>Aumentamos tu presencia digital.</p>
-        </article>
-    </section>
+<h2 class="text-4xl font-bold mb-4">Bienvenidos</h2>
 
-    <section identificacion="contacto">
-        <h2>Contacto</h2>
-        <form>
-            <div>
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" placeholder="Tu nombre">
-            </div>
-            
-            <div>
-                <label for="email">Email:</label>
-                <input type="email" id="email" placeholder="tu@email.com">
-            </div>
-            <button type="submit">Enviar</button>
-        </form>
-    </section>
+<p class="mb-6 text-gray-600">
+Somos una empresa dedicada a crear soluciones digitales
+</p>
 
-</main>
+<div class="flex justify-center gap-4">
 
+<button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600">
+Ver más
+</button>
 
-<footer>
-    <p>©  2024 Mi Empresa</p>
+<a href="#contacto" class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600">
+Contactar
+</a>
+
+</div>
+
+</section>
+
+<!-- SECCIÓN SERVICIOS -->
+<section id="servicios" class="py-16 px-6 max-w-6xl mx-auto">
+
+<h2 class="text-3xl font-bold text-center mb-10">
+Nuestros Servicios
+</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<article class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="text-xl font-semibold mb-2">Diseño Web</h3>
+<p class="text-gray-600">
+Creamos sitios web modernos y funcionales.
+</p>
+</article>
+
+<article class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="text-xl font-semibold mb-2">Desarrollo</h3>
+<p class="text-gray-600">
+Programamos aplicaciones a medida.
+</p>
+</article>
+
+<article class="bg-gray-100 p-6 rounded-lg shadow">
+<h3 class="text-xl font-semibold mb-2">Marketing</h3>
+<p class="text-gray-600">
+Aumentamos tu presencia digital.
+</p>
+</article>
+
+</div>
+
+</section>
+
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" class="bg-gray-100 py-16 px-6">
+
+<h2 class="text-3xl font-bold text-center mb-8">
+Contacto
+</h2>
+
+<form class="max-w-xl mx-auto bg-white p-6 rounded-lg shadow">
+
+<div class="mb-4">
+<label class="block mb-1 font-semibold">Nombre</label>
+<input type="text" placeholder="Tu nombre"
+class="w-full border border-gray-300 p-2 rounded">
+</div>
+
+<div class="mb-4">
+<label class="block mb-1 font-semibold">Email</label>
+<input type="email" placeholder="tu@email.com"
+class="w-full border border-gray-300 p-2 rounded">
+</div>
+
+<button type="submit"
+class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600">
+Enviar
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-800 text-white text-center p-4">
+
+<p>© 2024 Mi Empresa</p>
+
 </footer>
-
 
 </body>
 </html>
